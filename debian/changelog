@@ -1,3 +1,15 @@
+solarc-theme (800c997-6) focal; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging with the updated generator
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:40:26 -0800
+
 solarc-theme (800c997-5) focal; urgency=medium
 
   [ Khosrow Moossavi ]
